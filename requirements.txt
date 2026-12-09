@@ -1,0 +1,5 @@
+streamlit>=1.66
+plotly>=5.18
+reportlab>=4.0
+pypdf>=4.0
+pandas>=2.0

@@ -1,0 +1,1184 @@
+{
+ "source": "Case Definitions for Infectious Diseases in Malaysia, 4th Edition 2026, MOH Malaysia",
+ "page_offset_note": "printed page + 14 = PDF page (body pages)",
+ "entries": [
+  {
+   "entry_no": 1,
+   "disease": "Acquired Immunodeficiency Syndrome (AIDS)",
+   "icd11": "1C60-1C62.Z",
+   "source_pdf_pages": [
+    18,
+    19
+   ],
+   "source_printed_pages": [
+    4,
+    5
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the Prevention and Control of Infectious Diseases Act 1988 [ Act 342 ]. Any HIV positive case with signs of AIDS should be notified within seven (7) days. Notification is made only once for each AID",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 2,
+   "disease": "Acute Flaccid Paralysis (AFP)",
+   "icd11": "MB50-MB5Z",
+   "source_pdf_pages": [
+    20,
+    20
+   ],
+   "source_printed_pages": [
+    6,
+    6
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " AFP is an administratively notifiable disease. All suspected cases should be notified within seven (7) days. 4. References World Health Organization (2018). Vaccine-Preventable Diseases Surveillance Standards on Poliomyelitis. Ministry of Health Malaysia (202",
+   "classification_headings_auto": [
+    "Discarded AFP"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 3,
+   "disease": "Acute Poliomyelitis",
+   "icd11": "1C81",
+   "source_pdf_pages": [
+    21,
+    22
+   ],
+   "source_printed_pages": [
+    7,
+    8
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " CO NTE N TS Mandatory national notification of infectious diseases under the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Acute poliomyelitis case should be notified within 24 hours of diagnosis. Outbreak Situations The detection of any a",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed",
+    "Polio Compatible",
+    "Vaccine-Associated Paralytic Poliomyelitis (VAPP)"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 4,
+   "disease": "Acute Respiratory Infection (ARI)",
+   "icd11": "Multiple code depending on pathogen and clinical manisfestation",
+   "source_pdf_pages": [
+    23,
+    25
+   ],
+   "source_printed_pages": [
+    9,
+    11
+   ],
+   "surveillance_type_auto": "Sentinel surveillance",
+   "surveillance_text_excerpt": " National Sentinel Respiratory Surveillance. (ARI Surveillance complements existing ILI/SARI sentinel surveillance systems). Cluster of ARI cases should be notified within 24 hours. Outbreak Situations A cluster/outbreak of two (2) or more cases of ARI arising",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 5,
+   "disease": "Avian Influenza (AI) in Human",
+   "icd11": "1E31 & XN4TT",
+   "source_pdf_pages": [
+    26,
+    28
+   ],
+   "source_printed_pages": [
+    12,
+    14
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified and subsequently shared with the animal health agencies (currently ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 6,
+   "disease": "Brucellosis",
+   "icd11": "1B95",
+   "source_pdf_pages": [
+    29,
+    30
+   ],
+   "source_printed_pages": [
+    15,
+    16
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " Brucellosis is the administratively notifiable disease. All probable and confirmed cases should be notified within seven (7) days of diagnosis. Subsequently, Zoonoses Sector will notify the animal health agency within 24 hours. Outbreak Situations An outbreak",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 7,
+   "disease": "Chancroid",
+   "icd11": "1A90",
+   "source_pdf_pages": [
+    31,
+    31
+   ],
+   "source_printed_pages": [
+    17,
+    17
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All probable and confirmed cases should be notified within seven (7) days. 4. Reference Ministry of Health",
+   "classification_headings_auto": [
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 8,
+   "disease": "Chikungunya",
+   "icd11": "1D40",
+   "source_pdf_pages": [
+    32,
+    32
+   ],
+   "source_printed_pages": [
+    18,
+    18
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " CHIKV disease is an administratively notifiable disease. As per Administrative Directive Letter Bil. (58). dlm.KKM-171/CPBV/3/13, dated 23 July 2008, all confirmed cases must be notified within 24 hours of diagnosis. 4. References World Health Organization (2",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 9,
+   "disease": "Chlamydial Infection",
+   "icd11": "1C20-1C2Z",
+   "source_pdf_pages": [
+    33,
+    34
+   ],
+   "source_printed_pages": [
+    19,
+    20
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " CO NTE N TS Chlamydia is an administratively notifiable disease (National STI Surveillance). All confirmed cases should be notified within seven (7) days. 4. References Ministry of Health Malaysia (2024). Malaysian Guideline on the Management of the Sexually ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed",
+    "Criteria to Distinguish a New Case from an Existing Case"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 10,
+   "disease": "Cholera",
+   "icd11": "1A00",
+   "source_pdf_pages": [
+    35,
+    35
+   ],
+   "source_printed_pages": [
+    21,
+    21
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. Only confirmed cases should be regist",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 11,
+   "disease": "Conjunctivitis",
+   "icd11": "9A60-9A60.Z",
+   "source_pdf_pages": [
+    36,
+    37
+   ],
+   "source_printed_pages": [
+    22,
+    23
+   ],
+   "surveillance_type_auto": "Event-based/outbreak only",
+   "surveillance_text_excerpt": " Intensive surveillance should be maintained during outbreaks due to high infectivity, short incubation period and greater transmission risk. Cluster of conjunctivitis cases should be notified within 24 hours (event-based surveillance). Bacterial and viral con",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 12,
+   "disease": "COVID-19",
+   "icd11": "RA01.0",
+   "source_pdf_pages": [
+    38,
+    39
+   ],
+   "source_printed_pages": [
+    24,
+    25
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " CO NTE N TS Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All confirmed cases should be notified within 24 hours. 4. Reference Ministry of Health Malays",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 13,
+   "disease": "Dengue Fever",
+   "icd11": "1D20, 1D21, 1D22, 1D2Z",
+   "source_pdf_pages": [
+    40,
+    42
+   ],
+   "source_printed_pages": [
+    26,
+    28
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. Travel history to dengue-prone areas ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 14,
+   "disease": "Diphtheria",
+   "icd11": "1C17",
+   "source_pdf_pages": [
+    43,
+    44
+   ],
+   "source_printed_pages": [
+    29,
+    30
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " CO NTE N TS Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Any suspected case should be notified within 24 hours of diagnosis. However, only confirmed ca",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 15,
+   "disease": "Dysentery",
+   "icd11": "1A40.Z",
+   "source_pdf_pages": [
+    45,
+    45
+   ],
+   "source_printed_pages": [
+    31,
+    31
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within seven (7) days of diagnosis. Only cases with isolation of dy",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 16,
+   "disease": "Ebola",
+   "icd11": "1D60.0-1D60.0Z",
+   "source_pdf_pages": [
+    46,
+    47
+   ],
+   "source_printed_pages": [
+    32,
+    33
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of preliminary diagnosis. Outbreak Situation Intens",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 17,
+   "disease": "Food Poisoning",
+   "icd11": "1A10-1A1Z",
+   "source_pdf_pages": [
+    48,
+    49
+   ],
+   "source_printed_pages": [
+    34,
+    35
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. Laboratory confirmation is NOT requir",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 18,
+   "disease": "Gonococcal Infection",
+   "icd11": "1A70-1A7Z",
+   "source_pdf_pages": [
+    50,
+    50
+   ],
+   "source_printed_pages": [
+    36,
+    36
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Only confirmed cases should be notified within seven (7) days of diagnosis. 4. References U.S. Centers for",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 19,
+   "disease": "Haemophilus Influenzae Disease",
+   "icd11": "1C41, XN0FG",
+   "source_pdf_pages": [
+    51,
+    51
+   ],
+   "source_printed_pages": [
+    37,
+    37
+   ],
+   "surveillance_type_auto": "Laboratory-based",
+   "surveillance_text_excerpt": " National laboratory-based surveillance. 4. References U.S. Centers for Disease Control and Prevention (2024). Manual for the Surveillance of Vaccine Preventable Diseases, Chapter 2: Haemophilus Influenzae Invasive Disease. World Health Organization (2018). Va",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 20,
+   "disease": "Hand, Foot and Mouth Disease (HFMD)",
+   "icd11": "1F05.0",
+   "source_pdf_pages": [
+    52,
+    53
+   ],
+   "source_printed_pages": [
+    38,
+    39
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the Infectious Disease Prevention and Control Act 1988 [Act 342]. All suspected and confirmed case should be notified within 24 hours of diagnosis. Outbreak Situations The occurrence of two (2) or m",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 21,
+   "disease": "Human Immunodeficiency Virus (HIV) Infection",
+   "icd11": "1C60-1C62.Z",
+   "source_pdf_pages": [
+    54,
+    54
+   ],
+   "source_printed_pages": [
+    40,
+    40
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All positive HIV cases should be notified within seven (7) days of diagnosis. 3. References World Health O",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 22,
+   "disease": "Influenza-Like Illness (ILI)",
+   "icd11": "1E32",
+   "source_pdf_pages": [
+    55,
+    55
+   ],
+   "source_printed_pages": [
+    41,
+    41
+   ],
+   "surveillance_type_auto": "Sentinel surveillance",
+   "surveillance_text_excerpt": " National Sentinel Surveillance of Influenza-Like Illness (ILI) and Severe Acute Respiratory Infection (SARI). Cluster cases should be notified within 24 hours. 4. References Ministry of Health Malaysia (2015). Malaysia Influenza Surveillance Protocol. Ministr",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 23,
+   "disease": "Life Threatening Microorganisms",
+   "icd11": null,
+   "source_pdf_pages": [
+    56,
+    58
+   ],
+   "source_printed_pages": [
+    42,
+    44
+   ],
+   "surveillance_type_auto": "UNCLEAR",
+   "surveillance_text_excerpt": " Life-Threatening Microbial Infection listed in Schedule 1 is an immediately notifiable condition under the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected, probable, and confirmed cases shall be notified to the Ministry of Heal",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable Case",
+    "Conﬁrmed Case",
+    "Excluded Case"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 24,
+   "disease": "Leprosy (Hansen's Disease)",
+   "icd11": "1B20-1B20.Z",
+   "source_pdf_pages": [
+    59,
+    61
+   ],
+   "source_printed_pages": [
+    45,
+    47
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " CO NTE N TS Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Any case that meets any of the above case definitions should be notified within seven (7) days",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 25,
+   "disease": "Leptospirosis",
+   "icd11": "1B91",
+   "source_pdf_pages": [
+    62,
+    63
+   ],
+   "source_printed_pages": [
+    48,
+    49
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Probable and confirmed cases should be notified within 24 hours of diagnosis. Outbreak Situations An outbr",
+   "classification_headings_auto": [
+    "Suspect",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 26,
+   "disease": "Lymphatic Filariasis",
+   "icd11": "1F66.3-1F66.3Z",
+   "source_pdf_pages": [
+    64,
+    65
+   ],
+   "source_printed_pages": [
+    50,
+    51
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " Lymphatic filariasis is an administratively notifiable disease. All confirmed cases should be notified within seven (7) days of diagnosis. Method of Disease Surveillance Passive surveillance: Routine case notification by hospitals and health facilities to the",
+   "classification_headings_auto": [
+    "Suspected",
+    "Confirmed Asymptomatic Filariasis",
+    "Confirmed Symptomatic Filariasis"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 27,
+   "disease": "Malaria",
+   "icd11": "1F40-1F4Z",
+   "source_pdf_pages": [
+    66,
+    67
+   ],
+   "source_printed_pages": [
+    52,
+    53
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected malaria cases should be notified within seven (7) days from the date of presentation in acco",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed Asymptomatic",
+    "Conﬁrmed Uncomplicated",
+    "Conﬁrmed Severe or Complicated"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 28,
+   "disease": "Marburg Virus Diseases (MVD)",
+   "icd11": "1D60.10, 1D60.1Z",
+   "source_pdf_pages": [
+    68,
+    70
+   ],
+   "source_printed_pages": [
+    54,
+    56
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " MVD is an administratively notifiable disease under the Prevention and Control of Infectious Diseases Act 1988 [Act 342], reference number 32, includes any other life-threatening microbial infections listed in the First Schedule. All suspected cases shall be ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 29,
+   "disease": "Measles",
+   "icd11": "1F03",
+   "source_pdf_pages": [
+    71,
+    72
+   ],
+   "source_printed_pages": [
+    57,
+    58
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected measles cases should be notified within 24 hours of diagnosis. 4. References Ministry of Hea",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed",
+    "Epidemiologically Linked Measles",
+    "Clinically Compatible Measles",
+    "Vaccine-Associated Measles (VAM)"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 30,
+   "disease": "Melioidosis",
+   "icd11": "1C42",
+   "source_pdf_pages": [
+    73,
+    74
+   ],
+   "source_printed_pages": [
+    59,
+    60
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " C ON T E N T S Melioidosis is an administratively notifiable disease. All probable or confirmed cases should be notified within seven (7) days of diagnosis. Outbreak Situations An outbreak is defined as two (2) or more probable/confirmed cases that are epidem",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 31,
+   "disease": "Middle East Respiratory Syndrome Coronavirus (MERS-CoV)",
+   "icd11": "1D64",
+   "source_pdf_pages": [
+    75,
+    76
+   ],
+   "source_printed_pages": [
+    61,
+    62
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. Note: Surveillance for Influenza-like",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Confirmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 32,
+   "disease": "Mpox",
+   "icd11": "1E71",
+   "source_pdf_pages": [
+    77,
+    79
+   ],
+   "source_printed_pages": [
+    63,
+    65
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Prevention and Control of Infectious Diseases (Amendment of First Schedule) Order 2024. All suspected case",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed",
+    "Discarded"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 33,
+   "disease": "Mumps",
+   "icd11": "1D80",
+   "source_pdf_pages": [
+    80,
+    80
+   ],
+   "source_printed_pages": [
+    66,
+    66
+   ],
+   "surveillance_type_auto": "Event-based/outbreak only",
+   "surveillance_text_excerpt": " Only outbreak should be notified and investigated. Cluster of mumps cases should be notified under event-based surveillance within 24 hours. 4. Reference World Health Organisation (2018). Vaccine Preventable Diseases Surveillance Standard: Mumps. 66 ",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 34,
+   "disease": "Nipah Virus (NiV) Infection",
+   "icd11": "1D6Y & XN931",
+   "source_pdf_pages": [
+    81,
+    82
+   ],
+   "source_printed_pages": [
+    67,
+    68
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. Outbreak Situations A single confirme",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 35,
+   "disease": "Pertussis (Whooping Cough)",
+   "icd11": "1C12",
+   "source_pdf_pages": [
+    83,
+    83
+   ],
+   "source_printed_pages": [
+    69,
+    69
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within seven (7) days of diagnosis. 4. Reference World Health Organ",
+   "classification_headings_auto": [
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 36,
+   "disease": "Plague",
+   "icd11": "1B93-1B93.Z",
+   "source_pdf_pages": [
+    84,
+    85
+   ],
+   "source_printed_pages": [
+    70,
+    71
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " C ON T E N T S Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis 3.1 Outbreak Situations",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 37,
+   "disease": "Q Fever",
+   "icd11": "1C33, 1C33&XT5R, 1C33 & XT8W",
+   "source_pdf_pages": [
+    86,
+    88
+   ],
+   "source_printed_pages": [
+    72,
+    74
+   ],
+   "surveillance_type_auto": "Laboratory-based",
+   "surveillance_text_excerpt": " Laboratory-based surveillance by the National Public Health Laboratory (NPHL). Once confirmed, NPHL will notify the Zoonoses Control Sector within seven (7) days. Subsequently, Zoonoses Control Sector will notify the Department of Veterinary Services (DVS) wi",
+   "classification_headings_auto": [
+    "Case Classiﬁcation for Acute Q Fever",
+    "Case Classiﬁcation for Chronic Q Fever"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 38,
+   "disease": "Rabies",
+   "icd11": "1C82",
+   "source_pdf_pages": [
+    89,
+    90
+   ],
+   "source_printed_pages": [
+    75,
+    76
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases must be notified within 24 hours of diagnosis. Outbreak Situations A single confirmed ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 39,
+   "disease": "Relapsing Fever",
+   "icd11": "1C1J-1C1J.1",
+   "source_pdf_pages": [
+    91,
+    91
+   ],
+   "source_printed_pages": [
+    77,
+    77
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within seven (7) days of diagnosis. Outbreak Situations Intensive s",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 40,
+   "disease": "Rubella",
+   "icd11": "1F02",
+   "source_pdf_pages": [
+    92,
+    93
+   ],
+   "source_printed_pages": [
+    78,
+    79
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " C ON T E N T S Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342] (integrated measles and rubella surveillance). All suspected cases should be notified within",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed",
+    "Laboratory-Conﬁrmed Rubella Case",
+    "Epidemiologically Linked Rubella Case",
+    "Clinically Compatible Case"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 41,
+   "disease": "Rubella - Congenital Syndrome",
+   "icd11": "KA62.8",
+   "source_pdf_pages": [
+    94,
+    96
+   ],
+   "source_printed_pages": [
+    80,
+    82
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " C ON T E N T S Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342] (integrated measles and rubella surveillance). All suspected cases should be notified within",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Conﬁrmed",
+    "Laboratory-Conﬁrmed",
+    "Clinically Compatible",
+    "Congenital Rubella Infection (CRI)"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 42,
+   "disease": "Salmonellosis",
+   "icd11": "1A09.0",
+   "source_pdf_pages": [
+    97,
+    97
+   ],
+   "source_printed_pages": [
+    83,
+    83
+   ],
+   "surveillance_type_auto": "Laboratory-based",
+   "surveillance_text_excerpt": " Salmonella spp. (other than Salmonella Typhi/Paratyphi) should be reported through Laboratory-based Surveillance System. All Salmonella spp. isolates should be sent to NPHL, PHL Ipoh or IMR for serogrouping tests and case line listing. A salmonellosis case sh",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 43,
+   "disease": "Severe Acute Respiratory Infection (SARI)",
+   "icd11": "CA4Z",
+   "source_pdf_pages": [
+    98,
+    98
+   ],
+   "source_printed_pages": [
+    84,
+    84
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " National Sentinel Surveillance of Influenza-Like Illness (ILI) and SARI is an administratively notifiable disease. Cluster cases should be notified within 24 hours. 4. References Ministry of Health Malaysia (2015). Malaysia Influenza Surveillance Protocol, MO",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 44,
+   "disease": "Severe Acute Respiratory Syndrome (SARS)",
+   "icd11": "1D65",
+   "source_pdf_pages": [
+    99,
+    100
+   ],
+   "source_printed_pages": [
+    85,
+    86
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " Administrative notification (post-outbreak period). All suspected cases should be notified within 24 hours of diagnosis. 4. References https://www.who.int/health-topics/severe-acute-respiratory-syndrome Ministry of Health Malaysia (2026). Malaysia Respiratory",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 45,
+   "disease": "Syphilis",
+   "icd11": "1A60-1A6Z",
+   "source_pdf_pages": [
+    101,
+    104
+   ],
+   "source_printed_pages": [
+    87,
+    90
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All confirmed cases should be notified within seven (7) days of diagnosis. 3. References Ministry of Healt",
+   "classification_headings_auto": [
+    "Clinical Case Deﬁnition",
+    "Laboratory Criteria for Diagnosis",
+    "Suspected",
+    "Probable",
+    "Conﬁrmed",
+    "Clinical Case Deﬁnition",
+    "Laboratory Criteria for Diagnosis",
+    "Probable",
+    "Conﬁrmed",
+    "Syphilitic Stillbirth"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 46,
+   "disease": "Tetanus Neonatorum or Neonatal Tetanus",
+   "icd11": "1C15",
+   "source_pdf_pages": [
+    105,
+    105
+   ],
+   "source_printed_pages": [
+    91,
+    91
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Any suspected case should be notified within seven (7) days of diagnosis. 4. Special Aspects Intensive sur",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 47,
+   "disease": "Tetanus - Other",
+   "icd11": "1C13, 1C14",
+   "source_pdf_pages": [
+    106,
+    106
+   ],
+   "source_printed_pages": [
+    92,
+    92
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Any suspected case should be notified within seven (7) days of diagnosis. 4. Reference World Health Organi",
+   "classification_headings_auto": [],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 48,
+   "disease": "Tuberculosis (TB)",
+   "icd11": "1B10 -1B1Z",
+   "source_pdf_pages": [
+    107,
+    108
+   ],
+   "source_printed_pages": [
+    93,
+    94
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. Any case that fulfils any of the above case definitions should be notified within 24 hours of diagnosis. 4",
+   "classification_headings_auto": [
+    "Classification of a TB episode based on the method of diagnosis:",
+    "Classification based on drug resistance"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 49,
+   "disease": "Typhoid/Paratyphoid",
+   "icd11": "1A07-1A07.Z",
+   "source_pdf_pages": [
+    109,
+    110
+   ],
+   "source_printed_pages": [
+    95,
+    96
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within seven (7) days of diagnosis. Only confirmed cases should be ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Confirmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 50,
+   "disease": "Typhus and Other Rickettsioses",
+   "icd11": "1C30-1C30.Z",
+   "source_pdf_pages": [
+    111,
+    113
+   ],
+   "source_printed_pages": [
+    97,
+    99
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within seven (7) days of diagnosis. 4. Reference U.S. Centers for D",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 51,
+   "disease": "Viral Hepatitis A",
+   "icd11": "1E50.0",
+   "source_pdf_pages": [
+    114,
+    114
+   ],
+   "source_printed_pages": [
+    100,
+    100
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected and confirmed cases should be notified within seven (7) days of diagnosis. 4. References Min",
+   "classification_headings_auto": [
+    "Suspected",
+    "Confirmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 52,
+   "disease": "Viral Hepatitis B",
+   "icd11": "1E50.1",
+   "source_pdf_pages": [
+    115,
+    115
+   ],
+   "source_printed_pages": [
+    101,
+    101
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All confirmed acute and chronic cases should be notified within seven (7) days of diagnosis. 4. References",
+   "classification_headings_auto": [
+    "Suspected",
+    "Confirmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 53,
+   "disease": "Viral Hepatitis C",
+   "icd11": "1E51.0-1E51.1",
+   "source_pdf_pages": [
+    116,
+    117
+   ],
+   "source_printed_pages": [
+    102,
+    103
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All probable and confirmed Hepatitis C cases should be notified within seven (7) days of diagnosis. 4. Ref",
+   "classification_headings_auto": [
+    "Probable",
+    "Conﬁrmed",
+    "Probable",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 54,
+   "disease": "Viral Hepatitis - Others",
+   "icd11": "1E50.3 (Hepatitis D)",
+   "source_pdf_pages": [
+    118,
+    118
+   ],
+   "source_printed_pages": [
+    104,
+    104
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All confirmed acute cases should be notified within seven (7) days of diagnosis. 4. Reference Ministry of ",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 55,
+   "disease": "Viral Japanese Encephalitis (JE)",
+   "icd11": "1C85",
+   "source_pdf_pages": [
+    119,
+    119
+   ],
+   "source_printed_pages": [
+    105,
+    105
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All confirmed cases should be notified within seven (7) days of diagnosis. 4. Reference Ministry of Health",
+   "classification_headings_auto": [
+    "Suspected",
+    "Confirmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 56,
+   "disease": "Yaws",
+   "icd11": "1C1D-1C1D.3",
+   "source_pdf_pages": [
+    120,
+    121
+   ],
+   "source_printed_pages": [
+    106,
+    107
+   ],
+   "surveillance_type_auto": "Administrative",
+   "surveillance_text_excerpt": " C ON T E N T S Notification and surveillance of yaws is made by an administrative order (aim for yaws eradication by 2030). All probable and confirmed cases should be notified within seven (7) days of diagnosis. There is no need to notify cases of latent or n",
+   "classification_headings_auto": [
+    "Suspected",
+    "Probable",
+    "Confirmed",
+    "Latent"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 57,
+   "disease": "Yellow Fever",
+   "icd11": "1D47",
+   "source_pdf_pages": [
+    122,
+    123
+   ],
+   "source_printed_pages": [
+    108,
+    109
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. 4. Special Aspect Mandatory reporting",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  },
+  {
+   "entry_no": 58,
+   "disease": "Zika Virus Disease",
+   "icd11": "1D48, KA62.0",
+   "source_pdf_pages": [
+    124,
+    125
+   ],
+   "source_printed_pages": [
+    110,
+    111
+   ],
+   "surveillance_type_auto": "Mandatory (Act 342)",
+   "surveillance_text_excerpt": " Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]. All suspected cases should be notified within 24 hours of diagnosis. 110 C a s e Definit ions F or Infecti",
+   "classification_headings_auto": [
+    "Suspected",
+    "Conﬁrmed"
+   ],
+   "review_status": "INVENTORY_ONLY_NOT_VERIFIED"
+  }
+ ]
+}

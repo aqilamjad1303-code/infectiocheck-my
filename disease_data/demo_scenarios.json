@@ -1,0 +1,94 @@
+{
+ "13": [
+  {
+   "name": "Suspected: classic febrile illness, laboratory pending",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_retro_orbital_pain": "yes",
+    "sym_myalgia": "yes",
+    "lab_ns1": "pending",
+    "epi_travel_dengue_area_2w": "yes"
+   }
+  },
+  {
+   "name": "Confirmed: clinical features with NS1 positive",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_arthralgia": "yes",
+    "sym_rash": "yes",
+    "lab_ns1": "positive"
+   }
+  },
+  {
+   "name": "Dengue with warning signs (confirmed by PCR)",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_myalgia": "yes",
+    "sym_headache": "yes",
+    "ws_abdominal_pain": "yes",
+    "ws_persistent_vomiting_diarrhoea": "yes",
+    "ws_haematocrit_rise_platelet_fall": "yes",
+    "lab_pcr": "positive"
+   }
+  },
+  {
+   "name": "Severe dengue: Dengue Shock Syndrome",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_myalgia": "yes",
+    "ws_abdominal_pain": "yes",
+    "sev_dss": "yes",
+    "sev_severe_bleeding": "yes",
+    "lab_ns1": "positive",
+    "lab_igm_seroconversion": "pending"
+   }
+  },
+  {
+   "name": "Insufficient information: fever not assessed",
+   "answers": {
+    "sym_headache": "yes",
+    "sym_myalgia": "yes"
+   }
+  },
+  {
+   "name": "Contradictory laboratory entries (NS1 positive and negative)",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_myalgia": "yes",
+    "lab_ns1": [
+     "positive",
+     "negative"
+    ]
+   }
+  },
+  {
+   "name": "Single-sample IgM/IgG only (MOH: highly suggestive)",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_myalgia": "yes",
+    "lab_single_serum_igm_igg": "positive"
+   }
+  },
+  {
+   "name": "Does not meet clinical description",
+   "answers": {
+    "fever_high_grade": "yes",
+    "sym_headache": "yes",
+    "sym_retro_orbital_pain": "no",
+    "sym_myalgia": "no",
+    "sym_arthralgia": "no",
+    "sym_rash": "no",
+    "sym_mild_haemorrhagic": "no",
+    "nausea_vomiting": "no",
+    "aches_pains": "no",
+    "leukopenia": "no",
+    "tourniquet_positive": "no"
+   }
+  }
+ ]
+}

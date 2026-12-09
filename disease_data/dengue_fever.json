@@ -1,0 +1,692 @@
+{
+ "schema_version": 1,
+ "entry_no": 13,
+ "name": "Dengue Fever",
+ "icd11": "1D20, 1D21, 1D22, 1D2Z",
+ "source": {
+  "title": "Case Definitions for Infectious Diseases in Malaysia",
+  "edition": "4th Edition 2026",
+  "publisher": "Ministry of Health Malaysia"
+ },
+ "source_pdf_pages": [
+  40,
+  42
+ ],
+ "source_printed_pages": [
+  26,
+  28
+ ],
+ "rule_version": 1,
+ "verification_status": "tests_passed",
+ "human_review": "pending",
+ "criteria": [
+  {
+   "key": "fever_high_grade",
+   "domain": "clinical",
+   "label": "Acute onset of high-grade fever (usually 2-5 days or more)",
+   "input_type": "yesno",
+   "source_text": "Acute onset of high-grade fever of usually 2-5 days or more",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "fever_any",
+   "domain": "clinical",
+   "label": "Fever (any, for Section 1.2 criteria)",
+   "input_type": "yesno",
+   "source_text": "Fever and two (2) of the following",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_headache",
+   "domain": "clinical",
+   "label": "Headache",
+   "input_type": "yesno",
+   "source_text": "headache, retro-orbital pain, myalgia, arthralgia, rash and mild haemorrhagic manifestations",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_retro_orbital_pain",
+   "domain": "clinical",
+   "label": "Retro-orbital pain",
+   "input_type": "yesno",
+   "source_text": "headache, retro-orbital pain, myalgia, arthralgia, rash and mild haemorrhagic manifestations",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_myalgia",
+   "domain": "clinical",
+   "label": "Myalgia",
+   "input_type": "yesno",
+   "source_text": "headache, retro-orbital pain, myalgia, arthralgia, rash and mild haemorrhagic manifestations",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_arthralgia",
+   "domain": "clinical",
+   "label": "Arthralgia",
+   "input_type": "yesno",
+   "source_text": "headache, retro-orbital pain, myalgia, arthralgia, rash and mild haemorrhagic manifestations",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_rash",
+   "domain": "clinical",
+   "label": "Rash",
+   "input_type": "yesno",
+   "source_text": "headache, retro-orbital pain, myalgia, arthralgia, rash and mild haemorrhagic manifestations",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "sym_mild_haemorrhagic",
+   "domain": "clinical",
+   "label": "Mild haemorrhagic manifestations (epistaxis, gum bleeding, petechiae)",
+   "input_type": "yesno",
+   "source_text": "mild haemorrhagic manifestations (epistaxis, gums bleeding and petechiae)",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "nausea_vomiting",
+   "domain": "clinical",
+   "label": "Nausea, vomiting",
+   "input_type": "yesno",
+   "source_text": "Nausea, vomiting",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "aches_pains",
+   "domain": "clinical",
+   "label": "Aches and pains",
+   "input_type": "yesno",
+   "source_text": "Aches and pains",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "leukopenia",
+   "domain": "laboratory",
+   "label": "Leukopenia",
+   "input_type": "yesno",
+   "source_text": "Leukopenia",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Routine laboratory findings used in clinical criteria"
+  },
+  {
+   "key": "tourniquet_positive",
+   "domain": "clinical",
+   "label": "Positive tourniquet test",
+   "input_type": "yesno",
+   "source_text": "Positive tourniquet test",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Presenting features (MOH Sections 1.1 and 1.2 i)"
+  },
+  {
+   "key": "ws_abdominal_pain",
+   "domain": "clinical",
+   "label": "Warning sign: abdominal pain or tenderness",
+   "input_type": "yesno",
+   "source_text": "Abdominal pain or tenderness",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_persistent_vomiting_diarrhoea",
+   "domain": "clinical",
+   "label": "Warning sign: persistent vomiting and/or diarrhoea (>3 times per day)",
+   "input_type": "yesno",
+   "source_text": "Persistent vomiting and/or diarrhoea (>3 times per day)",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_fluid_accumulation",
+   "domain": "clinical",
+   "label": "Warning sign: clinical fluid accumulation (ascites, pleural effusion)",
+   "input_type": "yesno",
+   "source_text": "Clinical fluid accumulation (ascites, pleural effusion)",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_mucosal_bleeding",
+   "domain": "clinical",
+   "label": "Warning sign: mucosal bleeding",
+   "input_type": "yesno",
+   "source_text": "Mucosal bleeding",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_lethargy_restlessness",
+   "domain": "clinical",
+   "label": "Warning sign: lethargy, restlessness",
+   "input_type": "yesno",
+   "source_text": "Lethargy, restlessness",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_liver_enlargement_gt2cm",
+   "domain": "clinical",
+   "label": "Warning sign: liver enlargement >2 cm",
+   "input_type": "yesno",
+   "source_text": "Liver enlargement >2 cm",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_tender_liver",
+   "domain": "clinical",
+   "label": "Warning sign: tender liver",
+   "input_type": "yesno",
+   "source_text": "Tender liver",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Warning signs (MOH Section 1.2 ii)"
+  },
+  {
+   "key": "ws_haematocrit_rise_platelet_fall",
+   "domain": "laboratory",
+   "label": "Warning sign: rising haematocrit with rapid fall in platelet count",
+   "input_type": "yesno",
+   "source_text": "increased in haematocrit concurrent with rapid decrease in platelet count",
+   "source_pdf_page": 40,
+   "printed_page": 26,
+   "ui_group": "Routine laboratory findings used in clinical criteria"
+  },
+  {
+   "key": "sev_dss",
+   "domain": "clinical",
+   "label": "Severe plasma leakage: Dengue Shock Syndrome (DSS)",
+   "input_type": "yesno",
+   "source_text": "Dengue Shock Syndrome (DSS)",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Severe dengue criteria (MOH Section 1.2 iii)"
+  },
+  {
+   "key": "sev_fluid_resp_distress",
+   "domain": "clinical",
+   "label": "Severe plasma leakage: fluid accumulation with respiratory distress",
+   "input_type": "yesno",
+   "source_text": "Fluid accumulation with respiratory distress",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Severe dengue criteria (MOH Section 1.2 iii)"
+  },
+  {
+   "key": "sev_severe_bleeding",
+   "domain": "clinical",
+   "label": "Severe bleeding as evaluated by clinician",
+   "input_type": "yesno",
+   "source_text": "Severe bleeding as evaluated by clinician",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Severe dengue criteria (MOH Section 1.2 iii)"
+  },
+  {
+   "key": "sev_liver_ast_alt_gt1000",
+   "domain": "laboratory",
+   "label": "Severe organ involvement: AST or ALT >1,000 U/L",
+   "input_type": "yesno",
+   "source_text": "exceeding 1,000 U/L",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Routine laboratory findings used in clinical criteria"
+  },
+  {
+   "key": "sev_cns_impaired_consciousness",
+   "domain": "clinical",
+   "label": "Severe organ involvement: impaired consciousness (CNS)",
+   "input_type": "yesno",
+   "source_text": "impaired consciousness",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Severe dengue criteria (MOH Section 1.2 iii)"
+  },
+  {
+   "key": "sev_organ_failure",
+   "domain": "clinical",
+   "label": "Severe organ involvement: failure of heart and other organs",
+   "input_type": "yesno",
+   "source_text": "Failure of heart and other organs",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Severe dengue criteria (MOH Section 1.2 iii)"
+  },
+  {
+   "key": "lab_ns1",
+   "domain": "laboratory",
+   "label": "NS1 antigen detected in serum",
+   "input_type": "lab",
+   "source_text": "Detection of dengue non-structural protein 1 (NS1) from serum",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_igm_seroconversion",
+   "domain": "laboratory",
+   "label": "Dengue IgM seroconversion",
+   "input_type": "lab",
+   "source_text": "Dengue IgM seroconversion",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_igg_seroconversion",
+   "domain": "laboratory",
+   "label": "Dengue IgG seroconversion",
+   "input_type": "lab",
+   "source_text": "Dengue IgG seroconversion",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_pcr",
+   "domain": "laboratory",
+   "label": "Dengue virus genome detected by PCR (serum, CSF or biopsy)",
+   "input_type": "lab",
+   "source_text": "Detection of dengue virus genome in serum or CSF or biopsy samples by polymerase chain reaction (PCR)",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_virus_isolation",
+   "domain": "laboratory",
+   "label": "Dengue virus isolated (serum, plasma, leukocytes or biopsy)",
+   "input_type": "lab",
+   "source_text": "Isolation of dengue virus from serum, plasma, leukocytes or biopsy samples",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_antigen_tissue_postmortem",
+   "domain": "laboratory",
+   "label": "Dengue antigen in tissue biopsy by IHC or immunofluorescence (post-mortem cases)",
+   "input_type": "lab",
+   "source_text": "Demonstration of dengue virus antigen in tissue biopsy by immunohistochemistry or immunofluorescence (post-mortem cases)",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "lab_single_serum_igm_igg",
+   "domain": "laboratory",
+   "label": "Dengue IgM and/or IgG in a single serum sample (MOH: highly suggestive)",
+   "input_type": "lab",
+   "source_text": "Detection of dengue IgM and/or IgG in a single serum sample (highly suggestive)",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "qualifier": "highly_suggestive",
+   "ui_group": "Dengue diagnostic tests (MOH Section 1.3: any one of the following)"
+  },
+  {
+   "key": "epi_travel_dengue_area_2w",
+   "domain": "epidemiological",
+   "label": "Travel to dengue-prone area within 2 weeks before onset (context only)",
+   "input_type": "yesno",
+   "source_text": "Travel history to dengue-prone areas up to two (2) weeks prior to clinical onset warrants high index of suspicion",
+   "source_pdf_page": 41,
+   "printed_page": 27,
+   "ui_group": "Travel history (context only, not used in classification)"
+  }
+ ],
+ "defs": {
+  "clinical_dengue_1_1": {
+   "label": "Clinical case definition 1.1 (Dengue Fever)",
+   "source_pdf_page": 40,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "ref": "fever_high_grade"
+     },
+     {
+      "op": "AT_LEAST",
+      "n": 2,
+      "args": [
+       {
+        "ref": "sym_headache"
+       },
+       {
+        "ref": "sym_retro_orbital_pain"
+       },
+       {
+        "ref": "sym_myalgia"
+       },
+       {
+        "ref": "sym_arthralgia"
+       },
+       {
+        "ref": "sym_rash"
+       },
+       {
+        "ref": "sym_mild_haemorrhagic"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "clinical_dengue_1_2i": {
+   "label": "Clinical case definition 1.2(i) (Dengue without warning signs: fever + 2 of list)",
+   "source_pdf_page": 40,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "op": "OR",
+      "args": [
+       {
+        "ref": "fever_any"
+       },
+       {
+        "ref": "fever_high_grade"
+       }
+      ]
+     },
+     {
+      "op": "AT_LEAST",
+      "n": 2,
+      "args": [
+       {
+        "ref": "nausea_vomiting"
+       },
+       {
+        "ref": "sym_rash"
+       },
+       {
+        "ref": "aches_pains"
+       },
+       {
+        "ref": "leukopenia"
+       },
+       {
+        "ref": "tourniquet_positive"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "clinically_compatible": {
+   "label": "Compatible with MOH clinical description (1.1 OR 1.2(i))",
+   "source_pdf_page": 41,
+   "rule": {
+    "op": "OR",
+    "args": [
+     {
+      "def": "clinical_dengue_1_1"
+     },
+     {
+      "def": "clinical_dengue_1_2i"
+     }
+    ]
+   }
+  },
+  "any_warning_sign": {
+   "label": "Any warning sign (1.2 ii)",
+   "source_pdf_page": 40,
+   "rule": {
+    "op": "OR",
+    "args": [
+     {
+      "ref": "ws_abdominal_pain"
+     },
+     {
+      "ref": "ws_persistent_vomiting_diarrhoea"
+     },
+     {
+      "ref": "ws_fluid_accumulation"
+     },
+     {
+      "ref": "ws_mucosal_bleeding"
+     },
+     {
+      "ref": "ws_lethargy_restlessness"
+     },
+     {
+      "ref": "ws_liver_enlargement_gt2cm"
+     },
+     {
+      "ref": "ws_tender_liver"
+     },
+     {
+      "ref": "ws_haematocrit_rise_platelet_fall"
+     }
+    ]
+   }
+  },
+  "any_severe_criterion": {
+   "label": "At least one severe dengue criterion (1.2 iii)",
+   "source_pdf_page": 41,
+   "rule": {
+    "op": "OR",
+    "args": [
+     {
+      "ref": "sev_dss"
+     },
+     {
+      "ref": "sev_fluid_resp_distress"
+     },
+     {
+      "ref": "sev_severe_bleeding"
+     },
+     {
+      "ref": "sev_liver_ast_alt_gt1000"
+     },
+     {
+      "ref": "sev_cns_impaired_consciousness"
+     },
+     {
+      "ref": "sev_organ_failure"
+     }
+    ]
+   }
+  },
+  "laboratory_confirmed": {
+   "label": "Laboratory criteria met (any of the listed, 1.3)",
+   "source_pdf_page": 41,
+   "rule": {
+    "op": "OR",
+    "args": [
+     {
+      "ref": "lab_ns1"
+     },
+     {
+      "ref": "lab_igm_seroconversion"
+     },
+     {
+      "ref": "lab_igg_seroconversion"
+     },
+     {
+      "ref": "lab_pcr"
+     },
+     {
+      "ref": "lab_virus_isolation"
+     },
+     {
+      "ref": "lab_antigen_tissue_postmortem"
+     },
+     {
+      "ref": "lab_single_serum_igm_igg"
+     }
+    ]
+   }
+  }
+ },
+ "hierarchical": true,
+ "hierarchical_basis": "Section 2 defines Suspected as clinically compatible and Confirmed as clinically compatible AND laboratory confirmed, so Confirmed is a strict subset of Suspected.",
+ "classifications": [
+  {
+   "label": "Suspected",
+   "rank": 1,
+   "rule": {
+    "def": "clinically_compatible"
+   },
+   "source_text": "A case compatible with clinical description",
+   "source_pdf_page": 41
+  },
+  {
+   "label": "Confirmed",
+   "rank": 2,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "def": "clinically_compatible"
+     },
+     {
+      "def": "laboratory_confirmed"
+     }
+    ]
+   },
+   "source_text": "A case compatible with the clinical description and laboratory confirmed",
+   "source_pdf_page": 41
+  }
+ ],
+ "classifications_not_defined": [
+  "Probable",
+  "Excluded"
+ ],
+ "severity_grades": [
+  {
+   "label": "Dengue without warning signs",
+   "rank": 1,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "def": "clinical_dengue_1_2i"
+     },
+     {
+      "op": "NOT",
+      "args": [
+       {
+        "def": "any_warning_sign"
+       }
+      ]
+     },
+     {
+      "op": "NOT",
+      "args": [
+       {
+        "def": "any_severe_criterion"
+       }
+      ]
+     }
+    ]
+   },
+   "source_text": "Dengue without Warning Signs",
+   "source_pdf_page": 40
+  },
+  {
+   "label": "Dengue with warning signs",
+   "rank": 2,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "def": "clinically_compatible"
+     },
+     {
+      "def": "any_warning_sign"
+     }
+    ]
+   },
+   "source_text": "Dengue as defined above with any of the following",
+   "source_pdf_page": 40
+  },
+  {
+   "label": "Severe dengue",
+   "rank": 3,
+   "rule": {
+    "op": "AND",
+    "args": [
+     {
+      "def": "clinically_compatible"
+     },
+     {
+      "def": "any_severe_criterion"
+     }
+    ]
+   },
+   "source_text": "Dengue with at least one (1) of the following criteria",
+   "source_pdf_page": 41
+  }
+ ],
+ "severity_notes": [
+  {
+   "when_label": "Dengue with warning signs",
+   "text": "Dengue with warning sign requires strict observation and medical intervention.",
+   "source_text": "Dengue with warning sign requires strict observation and medical intervention",
+   "source_pdf_page": 40
+  },
+  {
+   "when_label": "Severe dengue",
+   "text": "Any change of diagnosis from dengue with warning signs to severe dengue should be re-notified.",
+   "source_text": "Any change of diagnosis from dengue with warning signs to severe dengue should be re-notified",
+   "source_pdf_page": 41
+  }
+ ],
+ "interpretation_notes": [
+  "MOH 'Suspected' = 'a case compatible with clinical description' without naming a sub-section. This tool accepts Section 1.1 OR Section 1.2(i) as the clinical description; the matched pathway is reported.",
+  "Section 1.2(ii)/(iii) say 'Dengue as defined above'. This tool requires the case to be clinically compatible (1.1 OR 1.2(i)) before warning-sign or severe grading applies.",
+  "Severity grading (Section 1.2) is reported separately from case classification (Section 2); the MOH text does not link them.",
+  "MOH lists single-sample IgM/IgG within 'any of the following' laboratory criteria but labels it 'highly suggestive'. It is counted per the list and flagged in the result.",
+  "No epidemiological criterion is part of the MOH Dengue classification; travel history is recorded as context only. No Probable or Excluded category is defined."
+ ],
+ "surveillance": {
+  "type": "mandatory_act342",
+  "type_text": "Mandatory national notification under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988 [Act 342]",
+  "type_source_text": "Mandatory national notification of infectious diseases under the First Schedule of the Prevention and Control of Infectious Diseases Act 1988",
+  "notify_within": "All suspected cases should be notified within 24 hours of diagnosis",
+  "notify_source_text": "All suspected cases should be notified within 24 hours of diagnosis",
+  "notes": [
+   "Travel history to dengue-prone areas up to two (2) weeks prior to clinical onset warrants high index of suspicion for further investigation."
+  ],
+  "special_aspects": [
+   "Any laboratory result obtained after the initial notification should be informed to the District Health Office."
+  ],
+  "special_source_text": "Any laboratory result obtained after the initial notification should be informed to the District Health Office",
+  "source_pdf_page": 41,
+  "special_pdf_page": 42
+ },
+ "references": [
+  "World Health Organization (2016). Technical Handbook for Dengue Surveillance, Dengue Outbreak Prediction/Detection and Outbreak Response.",
+  "Ministry of Health Malaysia (2015). CPG: Management of Dengue Infection in Adults (3rd Edition).",
+  "Ministry of Health Malaysia (2022). Pelan Strategik dan Kawalan Denggi Kebangsaan 2022 - 2026."
+ ],
+ "verification_note": "Automated: 44 tests pass incl. every quoted snippet found on its cited PDF page. Assistant read-through of pp. 40-42. Independent clinical/public-health review still pending."
+}

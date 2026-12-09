@@ -1,0 +1,15 @@
+:root { --navy:#0B2545; --teal:#0E9AA7; --grey:#F2F5F8; }
+h1,h2,h3 { color: var(--navy); letter-spacing: -0.01em; }
+[data-testid="stSidebar"] { background: var(--navy); }
+[data-testid="stSidebar"] * { color: #E8EEF4 !important; }
+[data-testid="stMetric"] { background: var(--grey); border-left: 4px solid var(--teal); padding: 10px 14px; border-radius: 6px; }
+.ic-banner { background:#FFF6E5; border:1px solid #F0C36D; color:#5B4300; padding:8px 12px; border-radius:6px; font-size:0.85rem; margin-bottom:10px; }
+.ic-badge { display:inline-block; padding:4px 12px; border-radius:14px; font-weight:600; font-size:0.9rem; color:#fff; }
+.ic-confirmed{background:#0B2545}.ic-suspected{background:#0E9AA7}.ic-probable{background:#3B7DD8}
+.ic-undetermined{background:#8A6D1D}.ic-notmet{background:#6B7785}.ic-other{background:#0E9AA7}
+.ic-card { background:var(--grey); border-radius:8px; padding:14px 16px; margin:6px 0; }
+.ic-small { font-size:0.8rem; color:#4a5a6a; }
+
+/* InfectioCheck logo: large white card at the top-left of the sidebar */
+[data-testid="stSidebarHeader"] { height: auto; padding-top: 1rem; padding-bottom: 0.5rem; }
+[data-testid="stSidebarLogo"] { height: auto !important; max-height: none !important; width: 100%; max-width: 13.5rem; border-radius: 12px; }
